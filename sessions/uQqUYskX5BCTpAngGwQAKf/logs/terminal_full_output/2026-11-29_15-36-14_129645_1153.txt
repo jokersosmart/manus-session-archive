@@ -1,0 +1,131 @@
+# Terminal Full Output
+# Terminal: work
+# Command: cd /home/ubuntu/research
+python3 filter_tree.py t3code "^docs/(user|internals)/" "settings" "^apps/server/src/telemetry/" "consent|optout|opt-out" 2>&1 | head -120
+# PID: 1153
+# Timestamp: 2026-11-29_15-36-14.129645
+# Original Length: 5230 characters
+# ----------------------------------------
+
+[32mubuntu@sandbox:~/research$ [0mcd /home/ubuntu/research
+python3 filter_tree.py t3code "^docs/(user|internals)/" "settings" "^apps/server/src/telemetry/" "consent|optout|opt-out" 2>&1 | head -120
+--- t3code / ^docs/(user|internals)/ (82 hits) ---
+   docs/internals/00_glossary.md
+   docs/internals/01_architecture.md
+   docs/internals/02_effect-services.md
+   docs/internals/03_providers.md
+   docs/internals/04_environment-auth.md
+   docs/internals/05_remote.md
+   docs/internals/06_t3-connect.md
+   docs/internals/07_server-updates.md
+   docs/internals/08_product-analytics.md
+   docs/internals/09_connection-runtime.md
+   docs/internals/10_web-ui.md
+   docs/internals/11_mobile-layout.md
+   docs/internals/12_mobile-navigation.md
+   docs/internals/13_mobile-development.md
+   docs/internals/14_i18n.md
+   docs/internals/15_testing.md
+   docs/internals/16_performance-regressions.md
+   docs/internals/17_scripts.md
+   docs/internals/adding-a-provider.md
+   docs/internals/images
+   docs/internals/images/mobile-layers.png
+   docs/internals/images/mobile-workspace-split.png
+   docs/user/README.md
+   docs/user/activity-log.md
+   docs/user/appearance.md
+   docs/user/background-service.md
+   docs/user/browser-import.md
+   docs/user/browser.md
+   docs/user/cli.md
+   docs/user/composer.md
+   docs/user/cursor.md
+   docs/user/default-browser.md
+   docs/user/devices.md
+   docs/user/diagnostics.md
+   docs/user/diffs.md
+   docs/user/faq.md
+   docs/user/guest-links.md
+   docs/user/html-renders.md
+   docs/user/install.md
+   docs/user/keybindings.md
+   docs/user/keyboard-focus.md
+   docs/user/managed-policy.md
+   docs/user/mobile-notifications.md
+   docs/user/multi-repo-projects.md
+   docs/user/open-source-licenses.md
+   docs/user/outside-agents.md
+   docs/user/permission-modes.md
+   docs/user/portable-handoffs.md
+   docs/user/project-settings.md
+   docs/user/prompt-links.md
+   docs/user/providers-acp.md
+   docs/user/providers-antigravity.md
+   docs/user/providers-claude.md
+   docs/user/providers-codex.md
+   docs/user/providers-fx.md
+   docs/user/providers-grok.md
+   docs/user/providers-kiro.md
+   docs/user/providers-muse.md
+   docs/user/providers-opencode.md
+   docs/user/providers-pi.md
+   docs/user/question-attachments.md
+   docs/user/remote-access.md
+   docs/user/secrets-1password-connect.md
+   docs/user/secrets-1password-service-account.md
+   docs/user/secrets.md
+   docs/user/snap-shot.md
+   docs/user/source-control.md
+   docs/user/subagents.md
+   docs/user/t3-connect-troubleshooting.md
+   docs/user/t3-json.md
+   docs/user/telemetry.md
+   docs/user/terminal.md
+   docs/user/text-generation.md
+   docs/user/thread-migration.md
+   docs/user/thread-sidebar.md
+   docs/user/tools.md
+   docs/user/triage.md
+   docs/user/updating.md
+   docs/user/usage.md
+   docs/user/voice-input.md
+--- t3code / settings (466 hits) ---
+   .vscode/settings.json
+   apps/desktop/src/ipc/methods/clientSettings.ts
+   apps/desktop/src/permissions/MacSettingsWindow.test.ts
+   apps/desktop/src/permissions/MacSettingsWindow.ts
+   apps/desktop/src/settings
+   apps/desktop/src/settings/DesktopAppSettings.test.ts
+   apps/desktop/src/settings/DesktopAppSettings.ts
+   apps/desktop/src/settings/DesktopClientSettings.test.ts
+   apps/desktop/src/settings/DesktopClientSettings.ts
+   apps/desktop/src/settings/DesktopSavedEnvironments.test.ts
+   apps/desktop/src/settings/DesktopSavedEnvironments.ts
+   apps/mobile/modules/t3-native-controls/android/src/main/res/drawable/t3_settings.xml
+   apps/mobile/modules/t3-review-diff/tests/android/settings.gradle
+   apps/mobile/src/features/connection/PullRequestRoutingSettings.tsx
+   apps/mobile/src/features/diagnostics/SettingsDiagnosticsRouteScreen.tsx
+   apps/mobile/src/features/settings
+   apps/mobile/src/features/settings/ClaudeAccounts.tsx
+   apps/mobile/src/features/settings/CloudVoiceSection.tsx
+   apps/mobile/src/features/settings/EnvironmentRoutesSection.tsx
+   apps/mobile/src/features/settings/OutdatedServerUpdateSection.tsx
+   apps/mobile/src/features/settings/ProjectRepositoriesSection.tsx
+   apps/mobile/src/features/settings/ScheduledTaskPickerScreens.tsx
+   apps/mobile/src/features/settings/SettingsAboutRouteScreen.tsx
+   apps/mobile/src/features/settings/SettingsAppearanceRouteScreen.tsx
+   apps/mobile/src/features/settings/SettingsAuthRouteScreen.tsx
+   apps/mobile/src/features/settings/SettingsClientStorageRouteScreen.tsx
+   apps/mobile/src/features/settings/SettingsEnvironmentDetailRouteScreen.tsx
+   apps/mobile/src/features/settings/SettingsEnvironmentsRouteScreen.tsx
+   apps/mobile/src/features/settings/SettingsFollowUpRouteScreen.tsx
+   apps/mobile/src/features/settings/SettingsKeyboardRouteScreen.tsx
+   apps/mobile/src/features/settings/SettingsLanguageRouteScreen.tsx
+   apps/mobile/src/features/settings/SettingsLegalRouteScreen.tsx
+   apps/mobile/src/features/settings/SettingsNavigationRouteScreen.tsx
+   apps/mobile/src/features/settings/SettingsNotificationsRouteScreen.tsx
+   apps/mobile/src/features/settings/SettingsOpenSourceLicensesRouteScreen.tsx
+   apps/mobile/src/features/settings/SettingsProjectGroupingRouteScreen.tsx
+   apps/mobile/src/features/settings/SettingsProjectOverviewRouteScreen.tsx
+[32mubuntu@sandbox:~/research$ [0m

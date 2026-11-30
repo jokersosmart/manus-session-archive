@@ -1,0 +1,12 @@
+{
+  "chat": 38,
+  "queueStatusChange": 1,
+  "cascadeTaskClock": 5,
+  "resourceAccessed": 3,
+  "planUpdate": 1,
+  "newPlanStep": 1,
+  "sandboxUpdate": 5,
+  "toolUsed": 109,
+  "statusUpdate": 2,
+  "fileOperationPromotion": 1
+}

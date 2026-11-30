@@ -1,0 +1,14 @@
+# 絕對不要提交的東西
+.env
+.env.*
+.user_env
+.secrets/
+.gdrive-rclone.ini
+.manus/config/multiAccounts.json
+*.pem
+*.key
+hosts.yml
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db

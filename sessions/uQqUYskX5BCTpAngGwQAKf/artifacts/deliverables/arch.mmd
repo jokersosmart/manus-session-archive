@@ -1,0 +1,32 @@
+flowchart TB
+    subgraph T3["T3 Code ── 控制層（server-centric）"]
+        direction TB
+        T3A["Claude Code / Codex / Antigravity / Cursor …<br/>（你原本就登入的 CLI）"]
+        T3S["apps/server<br/>session 狀態・遙測・排程<br/>statev2.sqlite"]
+        T3D["Desktop（Electron）"]
+        T3W["Web"]
+        T3M["Mobile（iOS / Android）"]
+        T3R["T3 Connect relay"]
+        T3D -->|WebSocket| T3S
+        T3W -->|WebSocket| T3S
+        T3M --> T3R --> T3S
+        T3S -->|驅動| T3A
+        T3S -.->|每個 thread 一個 worktree| T3G["git worktree"]
+        T3G -->|commit / push / PR| T3P["GitHub"]
+    end
+
+    subgraph OR["Orca ── 派工層（worktree-centric）"]
+        direction TB
+        ORS["Slack / Linear / GitHub Issue"]
+        ORB["Bots：coordinator 拆任務"]
+        ORW["Worker agents 各自開 workspace"]
+        ORT["Workspace = git worktree"]
+        ORV["Remote Orca Server / SSH host / Cloud VM"]
+        ORS --> ORB --> ORW
+        ORB --> ORT
+        ORW --> ORT
+        ORT --> ORV
+        ORT -->|review / PR| ORP["GitHub / GitLab / Jira / Bitbucket"]
+    end
+
+    T3 ~~~ OR

@@ -1,0 +1,82 @@
+# Terminal Full Output
+# Terminal: work
+# Command: cd /home/ubuntu/research
+echo "########## T3CODE telemetry ##########"
+grep -i "telemetr\|analytics\|posthog\|sentry\|segment\|amplitude\|mixpanel" tree_t3code.txt | grep -v node_modules | head -60
+echo
+echo "########## T3CODE config files ##########"
+grep -iE "config|settings|\.json$" tree_t3code.txt | grep -viE "node_modules|test|__snapshots__|fixtures" | grep -E "^file" | head -60
+# PID: 1153
+# Timestamp: 2026-11-29_15-35-49.891611
+# Original Length: 5482 characters
+# ----------------------------------------
+
+[32mubuntu@sandbox:~$ [0mcd /home/ubuntu/research
+echo "########## T3CODE telemetry ##########"
+grep -i "telemetr\|analytics\|posthog\|sentry\|segment\|amplitude\|mixpanel" tree_t3code.txt | grep -v node_modules | head -60
+echo
+echo "########## T3CODE config files ##########"
+grep -iE "config|settings|\.json$" tree_t3code.txt | grep -viE "node_modules|test|__snapshots__|fixtures" | grep -E "^file" | head -60
+########## T3CODE telemetry ##########
+tree	.repos/alchemy-effect/demos/effect-prezzy/chapters/07-telemetry
+blob	.repos/alchemy-effect/demos/effect-prezzy/chapters/07-telemetry/alchemy.run.ts
+blob	.repos/alchemy-effect/demos/effect-prezzy/chapters/07-telemetry/index.html
+tree	.repos/alchemy-effect/demos/effect-prezzy/chapters/07-telemetry/migrations
+blob	.repos/alchemy-effect/demos/effect-prezzy/chapters/07-telemetry/migrations/0001_links.sql
+blob	.repos/alchemy-effect/demos/effect-prezzy/chapters/07-telemetry/package.json
+tree	.repos/alchemy-effect/demos/effect-prezzy/chapters/07-telemetry/src
+blob	.repos/alchemy-effect/demos/effect-prezzy/chapters/07-telemetry/src/Api.ts
+blob	.repos/alchemy-effect/demos/effect-prezzy/chapters/07-telemetry/src/Clicks.ts
+blob	.repos/alchemy-effect/demos/effect-prezzy/chapters/07-telemetry/src/Link.ts
+blob	.repos/alchemy-effect/demos/effect-prezzy/chapters/07-telemetry/src/LinkRoom.ts
+blob	.repos/alchemy-effect/demos/effect-prezzy/chapters/07-telemetry/src/Links.ts
+blob	.repos/alchemy-effect/demos/effect-prezzy/chapters/07-telemetry/src/Observability.ts
+blob	.repos/alchemy-effect/demos/effect-prezzy/chapters/07-telemetry/src/ShortyApi.ts
+blob	.repos/alchemy-effect/demos/effect-prezzy/chapters/07-telemetry/src/Storage.ts
+blob	.repos/alchemy-effect/demos/effect-prezzy/chapters/07-telemetry/src/client.ts
+blob	.repos/alchemy-effect/demos/effect-prezzy/chapters/07-telemetry/src/main.tsx
+blob	.repos/alchemy-effect/demos/effect-prezzy/chapters/07-telemetry/src/styles.css
+tree	.repos/alchemy-effect/demos/effect-prezzy/chapters/07-telemetry/test
+blob	.repos/alchemy-effect/demos/effect-prezzy/chapters/07-telemetry/test/api.test.ts
+blob	.repos/alchemy-effect/demos/effect-prezzy/chapters/07-telemetry/tsconfig.json
+blob	.repos/alchemy-effect/demos/effect-prezzy/chapters/07-telemetry/vite.config.ts
+blob	.repos/alchemy-effect/demos/effect-prezzy/intro/snippets/chat/Telemetry.ts
+blob	.repos/alchemy-effect/demos/effect-prezzy/scenes/07-telemetry.ts
+blob	.repos/alchemy-effect/examples/gcp-pubsub-fanout/src/Analytics.ts
+blob	.repos/alchemy-effect/packages/alchemy/src/Telemetry.ts
+tree	.repos/alchemy-effect/packages/alchemy/src/Telemetry
+blob	.repos/alchemy-effect/packages/alchemy/src/Telemetry/Attributes.ts
+blob	.repos/alchemy-effect/packages/alchemy/src/Telemetry/Layer.ts
+blob	.repos/alchemy-effect/packages/alchemy/src/Telemetry/Metrics.ts
+blob	.repos/alchemy-effect/packages/alchemy/src/TelemetryRelay.ts
+blob	.repos/alchemy-effect/packages/alchemy/src/TelemetryRuntime.ts
+blob	.repos/alchemy-effect/packages/alchemy/test/TelemetryRelay.test.ts
+blob	.repos/alchemy-effect/packages/alchemy/test/TelemetryRuntime.test.ts
+blob	.repos/alchemy-effect/packages/aws/src/EKS/AccessEntry.ts
+blob	.repos/alchemy-effect/packages/aws/src/EKS/DescribeAccessEntry.ts
+blob	.repos/alchemy-effect/packages/aws/src/EKS/DescribeAccessEntryHttp.ts
+tree	.repos/alchemy-effect/packages/aws/src/KinesisAnalyticsV2
+blob	.repos/alchemy-effect/packages/aws/src/KinesisAnalyticsV2/Application.ts
+blob	.repos/alchemy-effect/packages/aws/src/KinesisAnalyticsV2/ApplicationCloudWatchLoggingOption.ts
+blob	.repos/alchemy-effect/packages/aws/src/KinesisAnalyticsV2/ApplicationSnapshot.ts
+blob	.repos/alchemy-effect/packages/aws/src/KinesisAnalyticsV2/BindingHttp.ts
+blob	.repos/alchemy-effect/packages/aws/src/KinesisAnalyticsV2/CreateApplicationPresignedUrl.ts
+blob	.repos/alchemy-effect/packages/aws/src/KinesisAnalyticsV2/CreateApplicationPresignedUrlHttp.ts
+blob	.repos/alchemy-effect/packages/aws/src/KinesisAnalyticsV2/CreateApplicationSnapshot.ts
+blob	.repos/alchemy-effect/packages/aws/src/KinesisAnalyticsV2/CreateApplicationSnapshotHttp.ts
+blob	.repos/alchemy-effect/packages/aws/src/KinesisAnalyticsV2/DeleteApplicationSnapshot.ts
+blob	.repos/alchemy-effect/packages/aws/src/KinesisAnalyticsV2/DeleteApplicationSnapshotHttp.ts
+blob	.repos/alchemy-effect/packages/aws/src/KinesisAnalyticsV2/DescribeApplication.ts
+blob	.repos/alchemy-effect/packages/aws/src/KinesisAnalyticsV2/DescribeApplicationHttp.ts
+blob	.repos/alchemy-effect/packages/aws/src/KinesisAnalyticsV2/DescribeApplicationOperation.ts
+blob	.repos/alchemy-effect/packages/aws/src/KinesisAnalyticsV2/DescribeApplicationOperationHttp.ts
+blob	.repos/alchemy-effect/packages/aws/src/KinesisAnalyticsV2/DescribeApplicationSnapshot.ts
+blob	.repos/alchemy-effect/packages/aws/src/KinesisAnalyticsV2/DescribeApplicationSnapshotHttp.ts
+blob	.repos/alchemy-effect/packages/aws/src/KinesisAnalyticsV2/DescribeApplicationVersion.ts
+blob	.repos/alchemy-effect/packages/aws/src/KinesisAnalyticsV2/DescribeApplicationVersionHttp.ts
+blob	.repos/alchemy-effect/packages/aws/src/KinesisAnalyticsV2/ListApplicationOperations.ts
+blob	.repos/alchemy-effect/packages/aws/src/KinesisAnalyticsV2/ListApplicationOperationsHttp.ts
+blob	.repos/alchemy-effect/packages/aws/src/KinesisAnalyticsV2/ListApplicationSnapshots.ts
+blob	.repos/alchemy-effect/packages/aws/src/KinesisAnalyticsV2/ListApplicationSnapshotsHttp.ts
+########## T3CODE config files ##########
+[32mubuntu@sandbox:~/research$ [0m
